@@ -1,0 +1,47 @@
+# WordPress specific
+wordpress/wp-config.php
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/backup-db/
+wordpress/wp-content/advanced-cache.php
+wordpress/wp-content/wp-cache-config.php
+wordpress/wp-content/cache/
+wordpress/wp-content/uploads/
+wordpress/wp-content/blogs.dir/
+
+# WordPress core files (if you want to exclude them)
+# Uncomment these lines if you only want to track your custom theme/plugins
+wordpress/wp-admin/
+wordpress/wp-includes/
+# wordpress/*.php
+wordpress/wp-content/themes/twenty*/
+wordpress/wp-content/plugins/akismet/
+# wordpress/wp-content/plugins/hello.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.production
